@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="召唤随机坐骑" header="RANDOMMOUNT">
+    RandMount()
+  </Binding>
+</Bindings>
